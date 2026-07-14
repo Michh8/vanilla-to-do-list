@@ -57,6 +57,10 @@ button:hover {
     border-radius: 5px;
 }
 
+.task-item span {
+    overflow-wrap: anywhere;
+}
+
 .task-item.completed {
     background-color: #e8e8e8;
     border-left-color: #999;
@@ -103,4 +107,27 @@ button:hover {
     margin-top: 20px;
     color: #666;
     font-size: 14px;
+}
+
+.empty-message {
+    color: #999;
+    padding: 20px;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    body {
+        margin: 20px auto;
+    }
+
+    .input-section,
+    .task-item,
+    .task-buttons,
+    .filter-buttons {
+        flex-direction: column;
+    }
+
+    .task-buttons {
+        width: 100%;
+    }
 }
